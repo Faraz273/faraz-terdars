@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faraz Terdars موٹر پارٹس بزنس</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+      font-size: 28px;
+    }
+    .section {
+      padding: 30px;
+      background: white;
+      margin: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+      font-size: 20px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    .btn-whatsapp {
+      display: inline-block;
+      background-color: #25D366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+    .parts-list {
+      text-align: right;
+      padding: 10px;
+      margin-top: 10px;
+    }
+    form {
+      text-align: right;
+      max-width: 500px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0px 0px 5px rgba(0,0,0,0.1);
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    input[type="submit"] {
+      background-color: #333;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    input[type="submit"]:hover {
+      background-color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>Faraz Terdars موٹر پارٹس بزنس میں خوش آمدید</header>  <div class="section">
+    <h2>ہمارا کاروبار</h2>
+    <p>ہم اعلیٰ معیار کے موٹر پارٹس فراہم کرتے ہیں، جن میں انجن پارٹس، پسٹن، سلیوز، فلانچ، گورنر اسمبلی اور دیگر اسپیئر پارٹس شامل ہیں۔ ہم بہترین کوالٹی اور مناسب قیمتوں کے ساتھ کسٹمرز کو قابلِ اعتماد سروس فراہم کرتے ہیں۔</p>
+  </div>  <div class="section">
+    <h2>ہماری سروسز</h2>
+    <p>■ نئی اور استعمال شدہ موٹر پارٹس کی سیل<br>■ سپیشل آرڈر پارٹس کی بکنگ<br>■ انجن ریپئرنگ کے لیے ضروری پارٹس کی سپلائی<br>■ ریٹیل اور ہول سیل سروسز</p>
+  </div>  <div class="section">
+    <h2>پارٹس کی لسٹ</h2>
+    <div class="parts-list">
+      ■ پسٹن<br>
+      ■ سلیو<br>
+      ■ فلانچ<br>
+      ■ گورنر اسمبلی<br>
+      ■ شافٹ<br>
+      ■ انجن پارٹس<br>
+      ■ دیگر اسپیر پارٹس
+    </div>
+  </div>  <div class="section">
+    <h2>رابطہ</h2>
+    <p>فون: [اپنا نمبر درج کریں]<br>واٹس ایپ: [واٹس ایپ نمبر درج کریں]<br>ایڈریس: [اپنی دکان / مارکیٹ کا ایڈریس درج کریں]</p>
+    <a href="https://wa.me/[واٹس ایپ نمبر درج کریں]" class="btn-whatsapp">WhatsApp پر رابطہ کریں</a>
+  </div>  <div class="section">
+    <h2>آن لائن آرڈر فارم</h2>
+    <form action="#" method="post">
+      <label>نام:</label>
+      <input type="text" name="name" placeholder="اپنا نام درج کریں" required>
+      <label>ای میل:</label>
+      <input type="email" name="email" placeholder="اپنا ای میل درج کریں" required>
+      <label>فون نمبر:</label>
+      <input type="text" name="phone" placeholder="فون نمبر درج کریں" required>
+      <label>پارٹس کا نام اور تفصیل:</label>
+      <textarea name="order" placeholder="پارٹس کی تفصیل لکھیں" rows="4" required></textarea>
+      <input type="submit" value="آرڈر بھیجیں">
+    </form>
+  </div>  <footer>© 2025 Faraz Terdars موٹر پارٹس بزنس</footer>
+</body>
+</html>
